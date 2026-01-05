@@ -1,0 +1,105 @@
+Você vai ATUALIZAR a landing page existente do “Zoom CRM”. 
+Quero melhorias em 2 frentes: (1) COPY ultra nichada e focada em “PDF automático sem Word/Excel”, (2) DESIGN mais moderno com neon/glow/gradientes e animações suaves.
+
+REGRAS
+- Manter em HTML + CSS + JavaScript PURO (sem frameworks, sem libs externas).
+- Não criar arquivos extras. Tudo no index.html (com <style> e <script>).
+- Não usar promessas inventadas (“líder”, “centenas de empresas”, etc.).
+- Evitar qualquer claim de segurança/SSL/LGPD se não houver prova.
+- Entregar o código final completo do index.html.
+
+1) AJUSTES DE COPY (OBRIGATÓRIO)
+O foco principal deve ficar EXTREMAMENTE claro:
+“Gera orçamento em PDF automaticamente, sem abrir Word/Excel, sem planilha, sem fazer conta. O sistema calcula tudo e economiza horas, deixando a venda muito mais rápida.”
+
+SUBSTITUA A COPY ATUAL PELO SEGUINTE (use exatamente essas ideias, podendo melhorar a escrita):
+HERO:
+- Headline: “Gere orçamentos em PDF em minutos — sem Word, sem Excel e sem fazer conta”
+- Subheadline: “Você só escolhe o produto, coloca as medidas e o Zoom CRM calcula (m²/fixo/serviço) e gera o PDF profissional com sua marca pronto pra enviar no WhatsApp.”
+- Bullets:
+  • “Você seleciona o item e coloca as medidas — o cálculo é automático”
+  • “PDF sai em 1 clique, padronizado e profissional”
+  • “Sem copiar/colar, sem planilha, sem erro de cálculo”
+  • “Agilidade na resposta = mais chances de fechar”
+- CTA primário: “Quero ver uma demonstração”
+- CTA secundário: “Falar no WhatsApp”
+
+SEÇÃO “SALVA A VIDA” (logo após o hero):
+- Título: “Pare de montar orçamento. Comece a só gerar.”
+- Texto curto com realidade: “Abrir planilha, calcular m², formatar, exportar… isso mata tempo e dá erro.”
+- Passos:
+  1) Seleciona cliente
+  2) Escolhe itens (m²/fixo/serviço)
+  3) Digita medidas e acabamento
+  4) O sistema calcula tudo automaticamente
+  5) Clica em “Gerar PDF”
+  6) PDF baixa na hora, pronto pra enviar
+- Fecho: “Você economiza horas e responde rápido enquanto o cliente ainda está quente no WhatsApp.”
+
+SEÇÃO “PDF AUTOMÁTICO” (bloco dedicado):
+- Título: “PDF automático com sua marca — sem abrir Word e sem mexer em layout”
+- Bullets:
+  • “Gera PDF em 1 clique”
+  • “Padroniza proposta (sempre no mesmo modelo)”
+  • “Evita erro de cálculo e retrabalho”
+  • “Mais velocidade = mais fechamento”
+- Frase final forte: “Se você faz orçamento todo dia, isso paga o sistema no tempo que você deixa de perder.”
+
+CARDS de funcionalidades:
+- Remover repetição de títulos (ex: “Orçamentos Inteligentes” duplicado).
+- Cada card deve ter 1 frase forte + 3 bullets bem nichados (fachada/ACM/lona/adesivo/letra caixa, instalação, acabamento, sinal e pagamentos).
+
+REMOVER/ALTERAR claims genéricos:
+- Remova “A plataforma líder…”, “centenas de empresas…”, “padrão bancário SSL”, “LGPD compliant”, “100% seguro”.
+- Se quiser, mantenha só “Dados protegidos” de forma neutra OU remova totalmente.
+
+2) UPGRADE DE DESIGN (OBRIGATÓRIO)
+Quero um visual mais “SaaS premium neon” com gradientes e luzes suaves, mantendo elegância.
+
+PALETA
+- Fundo principal: #070A12 ou #0B0F17
+- Cards: #0F1624
+- Bordas: #1F2A3A
+- Texto: #E7EDF7
+- Primária (amarelo Zoom): #FFD200
+- Acentos neon secundários: cyan/azul (#00D4FF) e roxo (#8A5CFF) em gradientes, usados com moderação.
+
+EFEITOS VISUAIS
+- Adicionar “glow” suave nos CTAs e bordas de cards no hover.
+- Adicionar “neon gradient blobs” no background (pseudo-elementos) com blur grande e baixa opacidade:
+  - Um blob amarelo (#FFD200)
+  - Um blob cyan (#00D4FF)
+  - Um blob roxo (#8A5CFF)
+- Criar uma linha/grade sutil no fundo (grid) com opacidade baixa para dar textura.
+- Botões com efeito de luz (highlight) no hover e leve deslocamento.
+
+TIPOGRAFIA E LAYOUT
+- Fonte system-ui (sem importar).
+- Espaçamento generoso.
+- Seções com separadores leves e títulos bem destacados.
+- Cards com radius 16–20px e sombras suaves.
+
+3) ANIMAÇÕES E TRANSIÇÕES (OBRIGATÓRIO)
+- Implementar animações suaves com prefers-reduced-motion.
+- Transições (CSS) para hover/focus/active em botões, cards e links.
+- Animação “reveal on scroll” com IntersectionObserver:
+  - Itens entram com opacity 0 → 1 e translateY 12px → 0 em 600ms ease.
+- Header sticky com blur ao scroll.
+- FAQ accordion com transição suave de altura (CSS + JS).
+- Contadores (count-up) nos números do mini dashboard quando aparecer na tela.
+- Microinterações:
+  - card tilt MUITO sutil no hover (apenas desktop) OU glow pulse suave.
+  - CTA com shimmer leve (não exagerar).
+
+4) ACESSIBILIDADE E UX (OBRIGATÓRIO)
+- Foco visível em tudo.
+- Contraste suficiente.
+- Botões com aria-label quando necessário.
+- Modal de demonstração (se existir) com trap de foco e ESC para fechar.
+
+ENTREGA
+- Retorne o index.html completo atualizado com:
+  - Copy nova e nichada (principalmente “PDF automático sem Word/Excel”)
+  - Visual neon premium (gradientes e blobs)
+  - Animações/transições suaves (scroll reveal, accordion, count-up)
+  - Sem bibliotecas externas
