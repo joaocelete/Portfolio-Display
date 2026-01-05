@@ -1,0 +1,146 @@
+Você é um desenvolvedor front-end sênior + designer UI/UX. Crie uma PÁGINA DE VENDAS completa (landing page) para um SaaS chamado “Zoom CRM” voltado para empresas de COMUNICAÇÃO VISUAL.
+
+REQUISITOS TÉCNICOS (obrigatórios)
+- Entregar em 1 arquivo único: index.html (com <style> e <script> dentro do próprio arquivo).
+- Usar apenas HTML + CSS + JavaScript PURO (sem frameworks, sem bibliotecas externas).
+- Design responsivo (mobile-first) e compatível com Chrome/Edge/Safari.
+- Performance: CSS bem otimizado, JS leve.
+- Acessibilidade: bom contraste, foco visível, navegação por teclado.
+- Sem imagens externas obrigatórias. Onde houver mídia, use placeholders (ex.: <div class="media-placeholder">GIF/VIDEO</div>) e comentários indicando onde inserir.
+- Criar uma estrutura clara e bem organizada com comentários no HTML e no CSS.
+
+OBJETIVO
+- Converter empresas de comunicação visual para pedir demonstração e/ou assinar o sistema.
+- O tom do texto deve ser direto, nichado, “vida real do WhatsApp + planilha”, sem promessas mentirosas de números.
+
+LINGUAGEM / COPY
+- Escreva em português do Brasil.
+- Copy persuasiva e nichada, usando dores e transformações: WhatsApp solto, planilha, orçamento inconsistente, follow-up esquecido, produção no grito, financeiro confuso.
+- Evite termos muito genéricos. Traga contexto de comunicação visual: fachadas, lona, adesivo, ACM, acrílico, letra caixa, placas, instalação.
+
+DESIGN (visual e estilo)
+- Estilo: moderno SaaS, clean, premium, com fundo escuro suave + detalhes em amarelo (cor primária #FFD200).
+- Use gradientes sutis, brilho suave (glow), bordas arredondadas, sombras suaves, e microinterações.
+- Tipografia: use system fonts (ex.: Inter-like: font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial).
+- Layout: largura máxima ~1100px, bastante espaço em branco, seções bem separadas.
+- Componentes: botões com hover/active, cards, badges, accordion (FAQ), sticky header, seção de planos, e uma barra de CTA fixa no mobile.
+- Animações: 
+  - fade/slide-in on scroll (IntersectionObserver)
+  - efeito de “glow” ao passar o mouse em cards
+  - botão com highlight
+  - números do dashboard com contagem animada (count-up) quando entra na tela
+- Modo dark refinado: fundo #0b0f17, cards #0f1624, bordas #1f2a3a, texto #e7edf7.
+
+ESTRUTURA DA PÁGINA (seções obrigatórias)
+1) HEADER sticky
+   - Logo textual: “Zoom CRM”
+   - Menu âncoras: Funcionalidades, Como funciona, Planos, FAQ
+   - Botão CTA: “Ver demonstração”
+
+2) HERO (primeira dobra) com destaque forte
+   - Headline (escolha a melhor):
+     “O CRM feito sob medida para Comunicação Visual — do primeiro ‘oi’ ao PDF + produção + financeiro”
+   - Subheadline: sistema 100% web que centraliza clientes, pipeline, orçamentos com cálculo automático, PDFs profissionais, produção e financeiro.
+   - Bullets de impacto:
+     - Orçamento por m², preço fixo ou serviço com total automático
+     - PDF profissional com template personalizável (logo, layout, condições)
+     - Pipeline Kanban com estágios e timeline
+     - Produção em Kanban do “Aguardando” ao “Concluído”
+     - Financeiro: entradas/saídas + sinal + pagamentos
+   - 2 CTAs:
+     Primário: “Quero ver uma demonstração”
+     Secundário: “Ver como funciona (2 min)”
+   - Bloco visual à direita: mock de dashboard (use cards fake + gráfico fake em CSS/SVG simples)
+
+3) SEÇÃO PROBLEMA (dor real)
+   - Título: “Você não perde vendas por falta de cliente. Você perde por falta de processo.”
+   - Lista “realidade”: WhatsApp, planilha, follow-up, produção, financeiro confuso.
+   - Fecho: “O Zoom CRM organiza o fluxo inteiro em um sistema só.”
+
+4) SEÇÃO TRANSFORMAÇÃO (Antes → Depois)
+   - 4 cards comparando Antes e Depois:
+     - orçamento inconsistente → orçamento rápido e padronizado
+     - follow-up esquecido → pipeline com histórico/timeline
+     - produção no grito → produção com status e prazos
+     - financeiro confuso → entradas/saídas + sinal + pagamentos
+
+5) SEÇÃO FUNCIONALIDADES POR MÓDULO (6 blocos)
+   Cada bloco com título, descrição curta, bullets e um mini “highlight”:
+   A) Clientes + Timeline
+   B) Orçamentos (m² / fixo / serviço + campos comerciais)
+   C) PDF profissional + template personalizável
+   D) Pipeline Kanban com estágios reais (Contato, Coleta, Qualificação, Cálculo, Envio, Follow-up, Fechado)
+   E) Produção Kanban (Aguardando, Em produção, Instalação, Concluído)
+   F) Financeiro (entradas, saídas, sinal, pagamentos; lógica e cálculos consistentes)
+
+6) SEÇÃO “COMO FUNCIONA” (passo a passo)
+   - 1) Configure empresa e logo
+   - 2) Cadastre clientes
+   - 3) Cadastre produtos (m²/fixo/serviço)
+   - 4) Gere orçamento e PDF
+   - 5) Acompanhe pipeline e follow-up
+   - 6) Aprovou? produção entra no fluxo
+   - 7) Controle financeiro (sinal, pagamentos, entradas/saídas)
+
+7) SEÇÃO DIFERENCIAL (contra CRM genérico)
+   - Tabela comparativa simples (2 colunas):
+     CRM genérico vs Zoom CRM
+     Zoom CRM tem: orçamento m², PDF template, produção, fluxo do nicho
+
+8) SEÇÃO PLANOS / OFERTA (com placeholders)
+   - 3 cards: Start / Pro / Premium
+   - Campos com placeholder para preço:
+     - “R$ XX/mês”
+   - Inclusões sugeridas:
+     Start: essenciais
+     Pro: tudo + recursos avançados
+     Premium: onboarding + implementação assistida
+   - Bônus (3):
+     - Template premium de PDF
+     - Checklist do processo comercial
+     - Pipeline recomendado configurado
+   - Garantia: 7 dias
+   - CTA em cada plano: “Assinar agora” / “Falar no WhatsApp”
+   - Incluir um “toggle” mensal/anual (mesmo que seja visual/placeholder)
+
+9) SEÇÃO FAQ (accordion)
+   Perguntas:
+   - Precisa instalar?
+   - Funciona no celular?
+   - Consigo personalizar o PDF com minha marca?
+   - Faz orçamento por m²?
+   - A produção fica ligada ao orçamento?
+   - Serve para fachada/adesivo/lona/letra caixa?
+   - Tem suporte/onboarding?
+
+10) SEÇÃO FINAL (último empurrão) + CTA grande
+   - Título: “Você pode continuar crescendo no improviso… ou virar uma operação de verdade.”
+   - CTA final: “Quero ver uma demonstração”
+   - Microcopy: “Sem compromisso. Resposta rápida.”
+
+11) FOOTER
+   - Nome do produto, links âncora
+   - Contato (placeholder WhatsApp/email)
+   - Copyright
+
+INTERAÇÕES EM JAVASCRIPT (obrigatórias)
+- Smooth scroll nos links âncora.
+- Header sticky mudando estilo ao scroll (backdrop blur).
+- IntersectionObserver para animações on-scroll (classe .reveal).
+- Accordion do FAQ com animação.
+- Toggle mensal/anual (altera preços no DOM com placeholders).
+- Botões CTA abrem modal simples:
+  - Modal “Pedir demonstração”
+  - Campos: Nome, Empresa, WhatsApp, Email
+  - Validação básica (obrigatório)
+  - Ao enviar: mostrar mensagem de sucesso (sem backend) e opção de redirecionar para WhatsApp (placeholder link wa.me)
+- Mobile CTA bar fixa no rodapé com botão “Ver demonstração”.
+
+DETALHES IMPORTANTES
+- Use componentes bem desenhados: cards com hover glow, badges, grid, ícones simples em SVG inline.
+- Não use lorem ipsum. Escreva texto real com a copy acima.
+- Inclua comentários “// TODO: colocar preço real” e “// TODO: colocar link real do WhatsApp”.
+- Garanta que fique bonito mesmo sem imagens.
+
+ENTREGA
+- Retorne APENAS o código final do arquivo index.html completo.
