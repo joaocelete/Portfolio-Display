@@ -502,18 +502,74 @@ export default function LandingPage() {
       </section>
 
       {/* Footer */}
-      <footer className="py-12 bg-background border-t border-border">
-        <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="text-xl font-bold tracking-tighter flex items-center gap-2">
-            <span className="text-primary">Zoom</span> CRM
+      <footer className="py-16 bg-background border-t border-border">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-4 gap-12 mb-12">
+            <div className="col-span-1 md:col-span-1">
+              <div className="text-xl font-bold tracking-tighter flex items-center gap-2 mb-6">
+                <span className="text-primary">Zoom</span> CRM
+              </div>
+              <p className="text-sm text-muted-foreground leading-relaxed">
+                A plataforma líder em gestão para empresas de comunicação visual no Brasil. Do orçamento à instalação.
+              </p>
+            </div>
+            
+            <div>
+              <h4 className="font-bold mb-6">Produto</h4>
+              <ul className="space-y-4 text-sm text-muted-foreground">
+                <li><button onClick={() => scrollToSection('features')} className="hover:text-primary transition-colors">Funcionalidades</button></li>
+                <li><button onClick={() => scrollToSection('how-it-works')} className="hover:text-primary transition-colors">Como Funciona</button></li>
+                <li><button onClick={() => scrollToSection('pricing')} className="hover:text-primary transition-colors">Planos e Preços</button></li>
+                <li><a href="#" className="hover:text-primary transition-colors">Demonstração</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="font-bold mb-6">Suporte</h4>
+              <ul className="space-y-4 text-sm text-muted-foreground">
+                <li><a href="#" className="hover:text-primary transition-colors">Central de Ajuda</a></li>
+                <li><a href="#" className="hover:text-primary transition-colors">WhatsApp Suporte</a></li>
+                <li><a href="#" className="hover:text-primary transition-colors">Status do Sistema</a></li>
+                <li><a href="#" className="hover:text-primary transition-colors">Blog Zoom</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="font-bold mb-6">Segurança e Confiança</h4>
+              <div className="space-y-4">
+                <div className="flex items-center gap-3 p-3 rounded-lg bg-card border border-border">
+                  <ShieldCheck className="w-5 h-5 text-green-500" />
+                  <div className="text-xs">
+                    <p className="font-bold text-foreground">Dados Criptografados</p>
+                    <p className="text-muted-foreground">Padrão Bancário SSL</p>
+                  </div>
+                </div>
+                <div className="flex items-center gap-3 p-3 rounded-lg bg-card border border-border">
+                  <ShieldCheck className="w-5 h-5 text-primary" />
+                  <div className="text-xs">
+                    <p className="font-bold text-foreground">LGPD Compliant</p>
+                    <p className="text-muted-foreground">100% Seguro no Brasil</p>
+                  </div>
+                </div>
+                <div className="flex gap-4 grayscale opacity-50 hover:opacity-100 transition-opacity">
+                  <div className="h-8 w-12 bg-muted rounded flex items-center justify-center text-[8px] font-bold">PIX</div>
+                  <div className="h-8 w-12 bg-muted rounded flex items-center justify-center text-[8px] font-bold">VISA</div>
+                  <div className="h-8 w-12 bg-muted rounded flex items-center justify-center text-[8px] font-bold">MASTER</div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div className="text-sm text-muted-foreground">
-            © 2026 Zoom CRM. Todos os direitos reservados.
-          </div>
-          <div className="flex gap-6">
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors">Termos</a>
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors">Privacidade</a>
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors">Contato</a>
+
+          <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-6">
+            <div className="flex flex-col items-center md:items-start gap-2">
+              <div className="text-sm text-muted-foreground">
+                © 2026 Zoom CRM. CNPJ: 00.000.000/0001-00. Feito com ❤️ no Brasil.
+              </div>
+            </div>
+            <div className="flex gap-6 text-sm">
+              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">Termos de Uso</a>
+              <a href="#" className="text-muted-foreground hover:text-primary transition-colors">Privacidade</a>
+            </div>
           </div>
         </div>
       </footer>
